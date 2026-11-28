@@ -1,7 +1,6 @@
-
 /* =========================================
    RAPID RIVER ADVENTURES
-   Complete reconstructed stylesheet
+   Optimized and standardized stylesheet
    ========================================= */
 
 /* 1. COLORS AND FONTS */
@@ -10,6 +9,12 @@
   --secondary-color: #f4d35e;
   --accent1-color: #1f2933;
   --accent2-color: #f7f7f7;
+
+  --white: #ffffff;
+  --dark-teal: #073f44;
+  --border-color: #cccccc;
+  --input-border: #777777;
+  --light-border: #aaaaaa;
 
   --heading-font: "Georgia", "Times New Roman", serif;
   --body-font: Arial, Helvetica, sans-serif;
@@ -25,7 +30,7 @@
 body {
   font-family: var(--body-font);
   color: var(--accent1-color);
-  background-color: #ffffff;
+  background-color: var(--white);
   line-height: 1.6;
 }
 
@@ -65,7 +70,7 @@ a {
 }
 
 a:hover {
-  color: #073f44;
+  color: var(--dark-teal);
 }
 
 main {
@@ -106,7 +111,7 @@ header nav ul {
 
 header nav a {
   display: inline-block;
-  color: #ffffff;
+  color: var(--white);
   text-decoration: none;
   font-weight: bold;
   padding: 0.75rem 1rem;
@@ -119,7 +124,7 @@ header nav a[aria-current="page"] {
   color: var(--accent1-color);
 }
 
-/* Supports the Home page's direct navigation links */
+/* Home page direct navigation */
 header nav:not(:has(ul)) {
   gap: 0.5rem;
 }
@@ -130,7 +135,7 @@ header nav:not(:has(ul)) {
 button {
   display: inline-block;
   background-color: var(--primary-color);
-  color: #ffffff;
+  color: var(--white);
   text-decoration: none;
   border: none;
   border-radius: 5px;
@@ -145,8 +150,8 @@ button {
 .cta-button:hover,
 .btn:hover,
 button:hover {
-  background-color: #073f44;
-  color: #ffffff;
+  background-color: var(--dark-teal);
+  color: var(--white);
   transform: translateY(-2px);
 }
 
@@ -191,7 +196,7 @@ button:hover {
   align-items: center;
   text-align: center;
   padding: 2rem;
-  color: #ffffff;
+  color: var(--white);
   background: linear-gradient(
     rgba(0, 0, 0, 0.35),
     rgba(0, 0, 0, 0.55)
@@ -199,7 +204,7 @@ button:hover {
 }
 
 .hero-content h1 {
-  color: #ffffff;
+  color: var(--white);
   font-size: clamp(2rem, 5vw, 3.5rem);
 }
 
@@ -375,7 +380,7 @@ button:hover {
 .newsletter-form input {
   width: 100%;
   padding: 0.8rem;
-  border: 1px solid #777777;
+  border: 1px solid var(--input-border);
   border-radius: 5px;
   font: inherit;
 }
@@ -389,17 +394,14 @@ button:hover {
   padding: 2.5rem 1rem;
   text-align: center;
   background-color: var(--primary-color);
-  color: #ffffff;
+  color: var(--white);
   border-radius: 8px;
   margin: 2rem 0;
 }
 
-.home-cta h2 {
-  color: #ffffff;
-}
-
+.home-cta h2,
 .home-cta p {
-  color: #ffffff;
+  color: var(--white);
 }
 
 /* 12. ABOUT PAGE HISTORY */
@@ -497,13 +499,13 @@ button:hover {
 
 .trip-matrix th,
 .trip-matrix td {
-  border: 1px solid #cccccc;
+  border: 1px solid var(--border-color);
   padding: 1rem;
 }
 
 .trip-matrix thead th {
   background-color: var(--primary-color);
-  color: #ffffff;
+  color: var(--white);
 }
 
 .trip-matrix tbody tr:nth-child(even) {
@@ -593,7 +595,7 @@ button:hover {
 .contact-form-panel textarea {
   width: 100%;
   padding: 0.8rem;
-  border: 1px solid #777777;
+  border: 1px solid var(--input-border);
   border-radius: 5px;
   font: inherit;
 }
@@ -603,7 +605,7 @@ button:hover {
 }
 
 .inquiry-purpose {
-  border: 1px solid #aaaaaa;
+  border: 1px solid var(--light-border);
   padding: 1rem;
   border-radius: 5px;
 }
@@ -675,7 +677,7 @@ footer {
   gap: 1.5rem;
   flex-wrap: wrap;
   background-color: var(--accent1-color);
-  color: #ffffff;
+  color: var(--white);
   padding: 1.5rem 2rem;
 }
 
@@ -690,7 +692,7 @@ footer nav {
 }
 
 footer nav a {
-  color: #ffffff;
+  color: var(--white);
   text-decoration: none;
 }
 
@@ -698,13 +700,13 @@ footer nav a:hover {
   color: var(--secondary-color);
 }
 
+footer .socialmedia {
+  gap: 0.75rem;
+}
+
 footer .socialmedia img {
   width: 32px;
   height: 32px;
-}
-
-footer .socialmedia {
-  gap: 0.75rem;
 }
 
 /* 18. ACCESSIBILITY */
@@ -745,10 +747,7 @@ footer .socialmedia {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .contact-layout {
-    grid-template-columns: 1fr;
-  }
-
+  .contact-layout,
   .history {
     grid-template-columns: 1fr;
   }
@@ -797,10 +796,7 @@ footer .socialmedia {
     font-size: 1.6rem;
   }
 
-  .hero:has(.hero-content) {
-    min-height: 380px;
-  }
-
+  .hero:has(.hero-content),
   .hero:has(.hero-content) > img {
     min-height: 380px;
   }
@@ -831,10 +827,7 @@ footer .socialmedia {
     grid-template-columns: 1fr;
   }
 
-  .home-support-card img {
-    height: 220px;
-  }
-
+  .home-support-card img,
   .trip-card img {
     height: 220px;
   }
@@ -856,10 +849,7 @@ footer .socialmedia {
     align-items: stretch;
   }
 
-  .newsletter-form div {
-    width: 100%;
-  }
-
+  .newsletter-form div,
   .newsletter-form button {
     width: 100%;
   }
