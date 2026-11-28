@@ -629,7 +629,7 @@ button:hover {
   display: flex;
   align-items: flex-start;
   gap: 0.6rem;
-  font-weight: normal !important;
+  font-weight: normal;
 }
 
 .newsletter-opt-in input {
