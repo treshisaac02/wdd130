@@ -65,8 +65,8 @@ main {
 
 /* 3. HEADER AND NAVIGATION */
 header {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: auto 1fr;
   align-items: center;
   gap: 1.5rem;
   padding: 1rem 2rem;
@@ -80,16 +80,17 @@ header .logo {
   object-fit: contain;
 }
 
-header nav,
-footer nav {
+header nav {
   display: flex;
+  justify-content: flex-end;
   align-items: center;
-  gap: 0.75rem;
 }
 
 header nav ul {
   display: flex;
   flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
   gap: 0.5rem;
   list-style: none;
 }
@@ -107,10 +108,6 @@ header nav a:hover,
 header nav a[aria-current="page"] {
   background: var(--secondary-color);
   color: var(--accent1-color);
-}
-
-header nav:not(:has(ul)) {
-  gap: 0.5rem;
 }
 
 /* 4. BUTTONS */
