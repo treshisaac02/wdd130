@@ -134,6 +134,7 @@ button:hover {
 
 .btn.primary { background: var(--primary-color); }
 
+
 /* 5. HERO */
 .hero {
   position: relative;
@@ -183,13 +184,11 @@ button:hover {
 }
 
 .hero:not(:has(.hero-content)) > h1 {
-  position: absolute;
   margin: 1.5rem 0;
   text-align: center;
 }
 
 .hero:not(:has(.hero-content)) > article {
-  position: absolute;
   display: flex;
   align-items: center;
   gap: 1.5rem;
@@ -199,11 +198,11 @@ button:hover {
 }
 
 .hero:not(:has(.hero-content)) > article img {
-  float: right;
   width: 220px;
   flex-shrink: 0;
   border-radius: 8px;
 }
+
 
 /* 6. HOME */
 .home-intro {
