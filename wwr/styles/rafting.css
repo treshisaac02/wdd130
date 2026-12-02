@@ -183,6 +183,7 @@ button:hover {
 }
 
 .hero:not(:has(.hero-content)) > h1 {
+  position: absolute;
   margin: 1.5rem 0;
   text-align: center;
 }
