@@ -1,3 +1,4 @@
+
 /* =========================================
    RAPID RIVER ADVENTURES
    Simplified CSS stylesheet
@@ -134,7 +135,6 @@ button:hover {
 
 .btn.primary { background: var(--primary-color); }
 
-
 /* 5. HERO */
 .hero {
   position: relative;
@@ -148,6 +148,7 @@ button:hover {
   object-fit: cover;
 }
 
+/* Home page hero */
 .hero:has(.hero-content) {
   min-height: 480px;
   overflow: hidden;
@@ -183,26 +184,31 @@ button:hover {
   font-size: 1.2rem;
 }
 
+/* About page hero */
 .hero:not(:has(.hero-content)) > h1 {
-  margin: 1.5rem 0;
+  position: absolute;
+  top: 1.5rem;
+  left: 0;
+  width: 100%;
   text-align: center;
 }
 
-.hero:not(:has(.hero-content)) > article {
-  display: flex;
-  align-items: center;
-  gap: 1.5rem;
+.hero article {
+  position: absolute;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  max-width: 650px;
   padding: 1.5rem;
   border-radius: 8px;
   background: var(--accent2-color);
 }
 
-.hero:not(:has(.hero-content)) > article img {
+.hero article img {
+  float: right;
   width: 220px;
-  flex-shrink: 0;
+  margin-left: 1.5rem;
   border-radius: 8px;
 }
-
 
 /* 6. HOME */
 .home-intro {
@@ -647,14 +653,16 @@ footer .socialmedia img {
   .hero-content { padding: 1rem; }
   .hero-content p { font-size: 1rem; }
 
-  .hero:not(:has(.hero-content)) > article {
-    flex-direction: column;
-    text-align: center;
+  .hero article {
+    right: 0.5rem;
+    bottom: 0.5rem;
+    max-width: calc(100% - 1rem);
+    padding: 1rem;
   }
 
-  .hero:not(:has(.hero-content)) > article img {
-    width: 100%;
-    max-width: 250px;
+  .hero article img {
+    width: 120px;
+    margin-left: 0.75rem;
   }
 
   .feature-grid,
