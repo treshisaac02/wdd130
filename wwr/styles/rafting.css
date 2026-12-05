@@ -494,7 +494,10 @@ button:hover {
   border-radius: 8px;
 }
 
-.contact-map a { margin-top: 0.75rem; }
+.contact-map a {
+  display: inline-block;
+  margin-top: 0.75rem;
+}
 
 .contact-form-panel {
   padding: 1.5rem;
@@ -588,9 +591,16 @@ footer nav a {
 
 footer nav a:hover { color: var(--secondary-color); }
 
+footer .socialmedia {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
 footer .socialmedia img {
   width: 32px;
   height: 32px;
+  filter: brightness(0) invert(1);
 }
 
 /* 13. ACCESSIBILITY */
