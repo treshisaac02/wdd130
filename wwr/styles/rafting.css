@@ -609,8 +609,14 @@ footer .socialmedia img {
 /* 14. TABLET */
 @media screen and (max-width: 900px) {
   header {
+    display: flex;
     flex-direction: column;
+    justify-content: center;
     text-align: center;
+  }
+
+  header nav {
+    width: 100%;
   }
 
   header nav ul { justify-content: center; }
